@@ -1,0 +1,1619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+
+    <title>Document</title>
+</head>
+<style>
+    body{
+        margin: 0%;
+        padding: 0%;
+        height: auto;
+    }
+    .main{
+        background-image: url(../Assets/Image/hero-bg.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 100vh;
+        width: 100%;
+    }
+    .bg{
+        height: 100vh;
+        width: 100%;
+        background-color: rgba(0, 0, 0, 0.712);
+    }
+    nav ul{
+    display: flex;
+    justify-content: center;
+}
+nav ul li{
+    list-style: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color:white;
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    margin: 15px;
+}
+nav ul li a:hover{
+     color: #F8BF4D;
+    }
+header{
+      background-color: rgb(0, 0, 0);
+      height: 10vh;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+}
+.btn{
+    width: 120px;
+    height: 35px;
+    padding: 1px;
+    background-color: black;
+    color: white;
+    border: 1.5px solid #F8BF4D;
+    border-radius: 3px;
+    transition-duration: .5s;
+}
+.btn:hover{
+    background-color: #F8BF4D;
+    transition-duration: .5s;
+}
+h1{
+    font-family: Raleway, sans-serif;
+    color: #ffffff;
+}
+.bmain{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+.main1{
+    height: 50vh;
+    width: 80%;
+    border: 1.5px solid #f8bf4d00;
+}
+.tb h1{
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    margin-top: 0%;
+    height: 10vh;
+    width: 100%;
+    color: #ffffff;
+    font-family: Poppins, sans-serif;
+    border: 1.5px solid #f8bf4d00;
+    font-size: 38px;
+    font-weight: 700;
+    transition-duration: 2s;
+    transition-delay: .5s;
+}
+.tb2 p{
+    margin-left: 0%;
+    display: flex;
+    justify-content: center;
+    transition-duration: 2s;
+    transition-delay: .5s;
+    height: 3vh;
+    width: 100%;
+    border: 1.5px solid #f8bf4d00;
+    color:#BBBBBB;
+    font-size: 18px;
+    font-family: Roboto, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+.bb{
+    margin-top: 1.5rem;
+    display: flex; 
+    justify-content: center;
+    gap: 15px;
+    height: 50%;
+    width: auto; 
+    border: 1.5px solid #f8bf4d00;
+}
+.sb1{
+    margin-top: 3rem;
+    height:130px;
+    width: 130px;
+    border: .2px solid #BBBBBB;
+    transition-duration: 2s;
+    transition-delay: .5s;  
+}
+.sb1:hover{
+    border:.2px solid #F8BF4D;
+    transition-duration: 2ss;
+}
+.sb2{
+    height: 130px;
+    margin-top: 3rem;
+    width: 130px;
+    border: .2px solid#BBBBBB;
+    transition-duration: 2s;
+    transition-delay: .5s;
+}
+.sb2:hover{
+    border:.2px solid #F8BF4D;
+    transition-duration: 2s;
+}
+.sb3{
+    height: 130px;
+    margin-top: 3rem;
+    width: 130px;
+    border:.2px solid #BBBBBB;
+    transition-duration: 2s;
+    transition-delay: .5s;
+}
+.sb3:hover{
+    border:.2px solid #F8BF4D;
+    transition-duration: 2s;
+}
+.sb4{
+    height: 130px;
+    margin-top: 3rem;
+    width: 130px;
+    transition: 6s;
+    transition-duration: 2s;
+    transition-delay: .5s;
+    border:.2px solid#BBBBBB;
+}
+.sb4:hover{
+    border:.2px solid #F8BF4D;
+    transition-duration: 2s;
+}
+.sb5{
+    height: 130px;
+    margin-top: 3rem;
+    width: 130px;
+    border:.2px solid #BBBBBB ;
+    transition-delay:.5s;
+    transition-duration: 2s;
+}
+.sb5:hover{
+    border:.2px solid #F8BF4D;
+    transition-duration: 2s;
+}
+i{
+    color: #F8BF4D;
+    font-size: 50px;
+    margin-left: 2.5rem;
+    margin-top: 1rem;
+}
+p{
+    color: #ffffff;
+    font-family: Raleway, sans-serif;;
+    font-size: 15px;
+    margin-left: 1.2rem;
+}
+/* main2 section */
+.main2{
+    margin-top: 3rem;
+    height: auto;
+    width: 100%;
+    border: #f8bf4d00 solid;
+}
+.mm2{
+    display: flex;
+    justify-content: center;
+    gap: 8rem;
+    height: auto;
+    width: 100%;
+    border: #00000000 solid;
+}
+.main2 img{
+    margin-left: 0%;
+}
+.tb3{
+    height: 340px;
+    width: 400px;
+    font-family: Raleway, sans-serif;
+    border: #f8bf4d00 solid;
+}
+.tb3 h2 {
+    color:#151515;
+    font-weight: 700;
+    line-height: 10px;
+}
+b{
+    font-size: 90%;
+    color:  #6b6969;
+    font-style: italic;
+    font-weight: normal;
+}
+/* main3section */
+.main3{
+    margin-top: 3rem;
+    height: 10vh;
+    width: 100%;
+    border: #ee020200 solid;
+}
+
+* { box-sizing: border-box; }
+
+body { font-family: sans-serif; }
+
+.carousel {
+  background-color: #ffffff;
+  height: 10vh;
+}
+.carousel-cell1 {
+  height: 100px;
+  width: 20%;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell2 {
+  width: 20%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell3 {
+  width: 20%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell4 {
+  width: 20%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell5 {
+ width: 20%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell6 {
+  width: 20%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell7 {
+  width: 20%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell8 {
+  height: 200px;
+width: 20%;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell9 {
+  width: 20%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell10 {
+  width: 20%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell11 {  width: 20%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell12 {
+  width: 20%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell13 {
+  width: 20%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell14 {
+  width: 20%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+/* cell number */
+.carousel-cell:before {
+  text-align: center;
+  content: counter(carousel-cell);
+  line-height: 200px;
+  font-size: 80px;
+}
+
+/* main4secon */
+.main4{
+    margin-top: 5rem;
+    height: 110vh;
+    width: 100%;
+    border: solid rgba(228, 145, 37, 0);
+}
+.text1{
+    height: 3vh;
+    width: 28%;
+    font-family: Raleway, sans-serif ;
+    color: #000000;
+    font-size: 20px;
+}
+.text2{
+    height: 2px;
+    width: 50%;
+    background-color: #ffc146;
+}
+.text3{
+    margin-left: 2.5rem;
+    height: 7vh;
+    width: 39%;
+    color: #000000;
+    font-size: 38px;
+    font-weight: 700;
+}
+.bbbb1{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 3rem;
+    margin-left: 3rem;
+    height: 39vh;
+    width: 90%;
+    border: #00000000 solid;
+}
+.bbbbc1{
+    height: 250px;
+    width: 250px;
+    border: 1.5px #575555 solid;
+    transition-duration: 1s;
+}
+.bbbbc1:hover{
+    transition-duration: 1s;
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.185);
+    border-color: #F8BF4D;
+}
+.bbbbc2{
+    height: 250px;
+    width: 250px;
+    border: 1.5px #575555 solid;
+    transition-duration: 1s;
+}
+.bbbbc2:hover{
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.267);
+    border-color: #F8BF4D;
+}
+.bbbbc3{
+    height: 250px;
+    width: 250px;
+    border: 1.5px #575555 solid;
+    
+    transition-duration: 1s;
+}
+.bbbbc3:hover{
+    border-color: #F8BF4D;
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.288);
+}
+.bbbb2{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+    margin-left: 3rem;
+    height: 39vh;
+    width: 90%;
+    border: #00000000 solid;
+}
+.bbbbc4{
+    height: 250px;
+    width: 250px;
+    border: 1.5px #575555 solid;
+    transition-duration: 1s;
+}
+.bbbbc4:hover{
+    border-color: #F8BF4D;
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.322);
+}
+.bbbbc5{
+    height: 250px;
+    width: 250px;
+    border: 1.5px #575555 solid;
+    transition-duration: 1s;
+}
+.bbbbc5:hover{
+    border-color: #F8BF4D;
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.356);
+}
+.bbbbc6{
+    height: 250px;
+    width: 250px;
+    border: 1.5px #575555 solid;
+    transition-duration: 1s;
+}
+.bbbbc6:hover{
+    border-color: #F8BF4D;
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.308);
+}
+.bbbb1 .bbbbc1 i {
+    font-size: 78px;
+    margin-left: 5rem;
+    margin-top: 2rem;
+}
+.bbbb1 .bbbbc2 i {
+    font-size: 78px;
+    margin-left: 5rem;
+    margin-top: 2rem;
+}
+.bbbb1 .bbbbc3 i {
+    font-size: 78px;
+    margin-left: 5rem;
+    margin-top: 2rem;
+}
+.bbbb2 .bbbbc4 i {
+    font-size: 78px;
+    margin-left: 5rem;
+    margin-top: 2rem;
+}
+.bbbb2 .bbbbc5 i {
+    font-size: 78px;
+    margin-left: 5rem;
+    margin-top: 2rem;
+}
+.bbbb2 .bbbbc6 i {
+    font-size: 78px;
+    margin-left: 5rem;
+    margin-top: 2rem;
+}
+.bbt1{
+    height: 110px;
+    width: 240px;
+    margin-top: 0%;
+}
+.bbt1 p {
+    color: #151515;
+    font-size: 20px;
+    margin-left: 5.5rem;
+    font-weight: 900;
+}
+.bbt1 b {
+    color: #575555;
+    margin-left: 4rem;
+}
+.bbt2{
+    height: 110px;
+    width: 240px;
+    margin-top: 0%;
+}
+.bbt2 p {
+    color: #151515;
+    font-size: 20px;
+    margin-left: 5.5rem;
+    font-weight: 900;
+}
+.bbt2 b {
+    color: #575555;
+    margin-left: 4rem;
+}
+.bbt3{
+    height: 110px;
+    width: 240px;
+    margin-top: 0%;
+}
+.bbt3 p {
+    color: #151515;
+    font-size: 20px;
+    margin-left: 5.5rem;
+    font-weight: 900;
+}
+.bbt3 b {
+    color: #575555;
+    margin-left: 4rem;
+}
+.bbt4{
+    height: 110px;
+    width: 240px;
+    margin-top: 0%;
+}
+.bbt4 p {
+    color: #151515;
+    font-size: 20px;
+    margin-left: 5.5rem;
+    font-weight: 900;
+}
+.bbt4 b {
+    color: #575555;
+    margin-left: 4rem;
+}
+.bbt5{
+    height: 110px;
+    width: 240px;
+    margin-top: 0%;
+}
+.bbt5 p {
+    color: #151515;
+    font-size: 20px;
+    margin-left: 5.5rem;
+    font-weight: 900;
+}
+.bbt5 b {
+    color: #575555;
+    margin-left: 4rem;
+}
+.bbt6{
+    height: 110px;
+    width: 240px;
+    margin-top: 0%;
+}
+.bbt6 p {
+    color: #151515;
+    font-size: 20px;
+    margin-left: 5.5rem;
+    font-weight: 900;
+}
+.bbt6 b {
+    color: #575555;
+    margin-left: 4rem;
+}
+/* .main3.0 section */
+.main03{
+    margin-top: 5rem;
+    height: 60vh;
+    width: 100%;
+    border: #00000000 solid;
+}
+.container {
+  display: flex;
+  align-items: flex-start;
+  width: 1000px;
+  border: #9c141400 solid;
+}
+
+.image-section img {
+  width: 100%;
+  height: 58vh;
+  border-radius: 2px;
+}
+
+.content-section {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.content-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background-color: #c0101000;
+  padding: 15px;
+  /* border-radius: 8px; */
+  height: 50px;
+  width: 90%;
+}
+
+.content-item .icon {
+  font-size: 24px;
+  color: #ffa500;
+}
+
+.content-item h3 {
+  color: #333;
+}
+
+.content-item p {
+  color: #555;
+}
+/* main5 section */
+.main5{
+ margin-top: 5rem;
+ border: #ff000000 solid;
+ height: 40vh;
+ width: 100%;
+ background-image: url(../Assets/Image/cta-bg.jpg);
+ background-size: cover;
+ background-attachment: fixed;
+ background-repeat: no-repeat;
+}
+.imgc{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 39vh;
+    width: 100%;
+    background-color: #000000a4;
+}
+.main5 .imgc  h3{
+    display: flex;
+    justify-content: center;
+    height: 6vh;
+    width: 100%;
+    border: #f8bf4d00 solid;
+}
+.main5 .imgc p{
+    display: flex;
+    justify-content: center;
+    height: 6vh;
+    width: 100%;
+    color: #BBBBBB;
+    border: #f8bf4d00 solid;
+}
+.itb{
+    margin-top: 2rem;
+    height: 35vh;
+    width: 80%;
+    border: #bbbbbb00 solid;
+}
+.main5 .imgc .itb h3{
+    margin-top: 0%;
+    color: #BBBBBB;
+    font-size: 28px;
+    font-family: Raleway, sans-serif;
+}
+.main5 .imgc .itb p{
+    margin-left: 0%;
+}
+.main5 .button10 .btn{
+    width: 120px;
+    height: 35px;
+    padding: 1px;
+    background-color: rgba(0, 0, 0, 0);
+    color: rgb(255, 255, 255);
+    border: 1.5px solid #F8BF4D;
+    border-radius: 3px;
+}
+.main5 .button10 .btn:hover{
+    background-color: #F8BF4D;
+    transition-duration: .5s;
+}
+.button10{
+    display: flex;
+    justify-content: center;
+    border: #f8bf4d00 solid;
+    height: 6vh;
+    width: 100%;
+}
+/* .main6 section */
+.main6{
+   margin-top: 1rem;
+   height: 160vh;
+   width: 100%;
+}
+.text1{
+    margin-left: 2rem;
+    display: flex;
+    align-items: center;
+    height: 4vh;
+    width: 28%;
+    font-family: Raleway, sans-serif ;
+    color: #6b6969;
+    font-size: 20px;
+}
+.text2{
+    margin-left: 1rem;
+    height: 2px;
+    width: 50%;
+    background-color: #F8BF4D;
+}
+.text3{
+    margin-left: 2.5rem;
+    height: 7vh;
+    width: 39%;
+    color: #151515;
+    font-size: 38px;
+    font-weight: 700;
+}
+.picbox{
+    height: 140vh;
+    width: 95%;
+    margin-left: 1.5rem;
+}
+.main6 .picbox2{
+    height: 51vh;
+    width: 100%;
+
+}
+.main6 .picbox2 img {
+    float: none;
+    margin-top: 0%;
+}
+.main6 .picbox3{
+    display: flex;
+    justify-content: space-between;
+    height: 50vh;
+    width: 100%;
+}
+.main6 .picbox3 img {
+    float: none;
+    margin-top: 0%;
+}
+.main6 .picbox4{
+    height: auto;
+    display: flex;
+    justify-content: end;
+    width: 100%;
+}
+.main6 .picbox4 img {
+    float: none;
+    margin-top: 0%;
+}
+/* .main7 section */
+.main7{
+    display: flex;
+    justify-content: center;
+    margin-top: 10rem;
+    display: flex;
+    height: auto;
+    width: auto;
+}
+.main7 img {
+    float: none;
+    margin-left: 1.5rem;
+    margin-top: 0%;
+}
+.main7t{
+    margin-left: 1rem;
+    height: 55vh;
+    width: 50%;
+   
+}
+.main7t b {
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 700;
+    font-family: Raleway, sans-serif;
+    color: #151515;
+}
+.main7t p {
+    font-size: 15px;
+    font-style: normal;
+    font-family: Raleway, sans-serif;
+    color: #575555;
+    margin-left: 0%;
+}
+.font1{
+    height: 13vh;
+    width: 50%;
+}
+.font1 i{
+    margin-top: 0%;
+    margin-left: 2rem;
+}
+.font1 b{
+    margin-left: 1rem;
+}
+.font1 p{
+    margin-top: 0%;
+}
+.font2{
+    margin-top: .9rem;
+    height: 15vh;
+    width: 50%;
+}
+.font2 i {
+    margin-left: 2rem;
+}
+.font2 b{
+    margin-left: 1rem;
+}
+.font2 p {
+    margin-top: 0% ;
+}
+.font3{
+    margin-left: 15.25rem;
+    margin-top: -13.2rem;
+    height: 13vh;
+    width: 50%;
+}
+.font3 i {
+    margin-left: 2rem;
+}
+.font3 b{
+    margin-left: 1rem;
+    margin-top: 0%;
+}
+.font3 p {
+    margin-top: 0% ;
+}
+.font4{
+    margin-left: 15.25rem;
+    margin-top: 1.9rem;
+    height: 13vh;
+    width: 50%;
+}
+.font4 i {
+    margin-left: 2rem;
+}
+.font4 b{
+    margin-left: 1rem;
+    margin-top: 0%;
+}
+.font4 p {
+    margin-top: 0% ;
+}
+.main8{
+    margin-top: 10rem;
+    height: 55vh;
+    width: 100%;
+}
+.main8 .carousel{
+    background-image: url(../Assets/Image/testimonials-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+}
+
+.carousel-cell {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  height: 350px;
+  margin-right: 10px;
+  background: rgba(0, 0, 0, 0.699);
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+
+/* cell number */
+.carousel-cell:before {
+  display: block;
+  text-align: center;
+  content: counter(carousel-cell);
+  line-height: 200px;
+  font-size: 5px;
+  color: rgba(255, 255, 255, 0);
+}
+.ccd{
+    margin-top: -1rem;
+    height: 260px;
+    width: 250px;
+}
+.ccd img{
+    float: none;
+    margin-left: 5rem;
+    margin-top: 0%;
+    border-radius: 50%;
+}
+.ccd b {
+    color: #ffffff;
+    font-style: normal;
+    font-size: 28px;
+    font-family: Raleway, sans-serif;
+}
+.ccd p {
+    margin: 0%;
+    margin-left: 5.5rem;
+}
+.ccd i {
+    font-size: 18px;
+    margin-left: 1rem;
+
+}
+.star{
+    margin-left: 1.5rem;
+    height: 30px;
+    width: 200px;
+}
+.ccd h1{
+    margin-top: 1.5rem;
+    margin-left: 0%;
+    font-style: normal;
+    color: #FAFAFA;
+    font-size: 15px;
+}
+/* .main9 section */
+.main9{
+    margin-top: 2rem;
+    height: auto;
+    width: 100%;
+}
+.teamm{
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    margin-top: 5rem;
+    height: auto;
+    width: 100%;
+    
+}
+.man{
+    height: 290px;
+    width: 200px;
+    background-color: #ffffff;
+    transition: 5s;
+}
+.man:hover{
+    transition: 5s;
+    box-shadow: 10px 10px 15px 15px rgba(0, 0, 0, 0.3);
+}
+.women{
+    height: 290px;
+    width: 200px;
+    background-color: #ffffff;
+    transition: 5s;
+}
+.women:hover{
+    transition: 5s;
+    box-shadow: 10px 10px 15px 15px rgba(0, 0, 0, 0.3);
+}
+.man2{
+    height: 290px;
+    width: 200px;
+    background-color: #ffffff;
+    transition: 5s;
+}
+.man2:hover{
+    transition: 5s;
+    box-shadow: 10px 10px 15px 15px rgba(0, 0, 0, 0.3);
+}
+.women2{
+    height: 290px;
+    width: 200px;
+    background-color: #ffffff;
+    transition: 5s;
+}
+.women2:hover{
+    transition: 5s;
+    box-shadow: 10px 10px 15px 15px rgba(0, 0, 0, 0.3);
+}
+.main9 h4{
+    color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    margin-top: 0%;
+}
+
+.main9 p{
+    display: flex;
+    justify-content: center;
+    font-size: 14px; 
+    color: #000000;
+    margin-left: 0%;
+}
+
+.main10{
+    margin-top: 5rem;
+    height:auto;
+    width: 100%;
+}
+.fontboss{
+    margin-left: 4rem;
+    margin-top: 2rem;
+    height: auto;
+    width: 400px;
+}
+.main10 .fontboss i {
+    color: #000000;
+    margin-left: 0%;
+    margin-top: 15%;
+    display: flex;
+}
+.main10 .fontboss h4{
+    margin-top: 0%;
+    margin-left: 0%;
+    color: #ffffff;
+    font-size: large;
+}
+.main10 .fontboss p{
+    color: #ffffff;
+    margin-left: 0%;
+}
+.add{
+    height: 100px;
+    width: 300px;
+}
+.call{
+    height: 100px;
+    width: 300px;
+}
+.mail{
+    height: 100px;
+    width: 300px;
+}
+.contactbox{
+    float: right;
+    height: 500px;
+    margin-top: 6rem;
+    width: 600px;
+    border: #00000000 solid;
+}
+input{
+    border-style: solid;
+    border-color: #F8BF4D;
+    border-radius: 20px;
+    height: 40px;
+    background-color: #000000b0;
+    width: 290px;
+    color: white;
+}
+textarea{
+    border-style: solid;
+    border-color: #F8BF4D;
+    border-radius: 20px;
+    background-color: #000000a8;
+    color: white;
+}
+.main10 .btn{
+    width: 120px;
+    height: 35px;
+    padding: 1px;
+    background-color: #000000a8;
+    color: white;
+    border: 1.5px solid #F8BF4D;
+    border-radius: 3px;
+    transition: 1s;
+    transition-duration: .5s;
+}
+.main10 .btn:hover{
+    background-color: #0edf4d;
+    border-color: #0edf4d;
+    transition-duration: .5s;
+}
+.main101{
+    background-image: url(../Assets/Image/bulidings.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.oggy{
+    height: auto;
+    width: 100%;
+    border: #000000 solid;
+}
+@media (max-width:320px) {
+    .main1{
+        height: 60%;
+        width: 100%;
+    }
+    nav ul li a{
+        margin: 2px;
+    }
+    nav li{
+        display: none;
+    }
+    .main1 .tb h1{
+        font-size: 32px;
+    }
+    .main1 .bb .sb1 i{
+        margin-left: 1.3rem;
+    }
+    .main1 .bb .sb2 i{
+        margin-left: 1.3rem;
+    }
+    .main1 .bb .sb3 i{
+        margin-left: 1.3rem;
+    }
+    .main1 .bb .sb1 p{
+        margin-left: 1.6rem;
+    }
+    .main1 .bb .sb2 p{
+        margin-left: 1.6rem;
+    }
+    .main1 .bb .sb3 p{
+        margin-left: 1.9rem;
+    }
+    .main1 .bb .sb4{
+        display: none;
+    }
+    .main1 .bb .sb5{
+        display: none;
+    }
+    .main{
+        width: 100%;
+    }
+    /* .main2 section */
+    .mm2{
+        gap: 2rem;
+        display: flex;
+        flex-direction: column;
+    }
+    .tb3{
+        width: 100%;
+    }
+    
+    .main2 .mm2 img{
+        height: 60%;
+        width: 100%;
+    }
+    .main2 .mm2 .tb2{
+        margin-top: 0%;
+    }
+    /* main3 section */
+    .main3{
+        margin-top: 10rem;
+    }
+    .carousel{
+        box-shadow: 5px 5px 5px 5px  #55555552;
+        border: .1px #3333334b solid;
+    }
+.carousel-cell1 {
+  height: 100px;
+  width: 50%;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell2 {
+  width: 50%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell3 {
+  width: 50%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell4 {
+  width: 50%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell5 {
+ width: 50%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell6 {
+  width: 50%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell7 {
+  width: 50%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell8 {
+  height: 200px;
+width: 50%;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell9 {
+  width: 50%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell10 {
+  width: 50%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell11 {  
+  width: 50%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell12 {
+  width: 50%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell13 {
+  width: 50%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+.carousel-cell14 {
+  width: 50%;
+  height: 200px;
+  border-radius: 5px;
+  counter-increment: carousel-cell;
+}
+/* .main4 section */
+.main4{
+    margin-top: 5rem;
+    height: 115vh;
+    width: 100%;
+    border: solid rgba(165, 123, 69, 0);
+}
+.text1{
+    margin-top: 1rem;
+    margin-left: 0%;
+    height: 3vh;
+    width: 60%;
+    font-family: Raleway, sans-serif ;
+    color: #555;
+    font-size: 15px;
+}
+.text2{
+    margin-left: 10%;
+    height: 2px;
+    width: 100%;
+    background-color: #f7bc48;
+}
+.text3{
+    margin-top: 1rem;
+    font-size: 30px;
+    width: 100%;
+    margin-left: 0%;
+    border: #00000000 solid;
+}
+.bbbb1{
+    margin-left: 5.5rem;
+    margin-top: 0%;
+    height: 20vh;
+    width: 50%;
+    border: #00000000 solid;
+}
+.bbbbc1{
+    display: none;
+}
+
+.bbbbc2{
+    height: 250px;
+    width: 250px;
+    border: 1.5px #575555 solid;
+    transition-duration: 1s;
+}
+.bbbbc2:hover{
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.267);
+    border-color: #F8BF4D;
+}
+.bbbbc3{
+    display: none;
+}
+.bbbb2{
+    margin-left: 5.5rem;
+    margin-top: 10rem;
+    height: 20vh;
+    width: 50%;
+    border: #00000000 solid;
+}
+.bbbbc4{
+display: none;
+}
+.bbbbc5{
+    margin-left: 0%;
+    height: 250px;
+    width: 250px;
+    border: 1.5px #575555 solid;
+    transition-duration: 1s;
+}
+.bbbbc5:hover{
+    border-color: #F8BF4D;
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.356);
+}
+.bbbbc6{
+   display: none;
+}
+/* .main03 section */
+.main03{
+    margin-top: 5rem;
+    height: auto;
+    width: 100%;
+    border: #91121200 solid;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  border: #9c141400 solid;
+}
+
+.image-section img {
+  width: 100%;
+  height: 58vh;
+  border-radius: 2px;
+}
+
+.content-section {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.content-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background-color: #c0101000;
+  height: 50px;
+  width: 100%;
+}
+
+.content-item .icon i {
+  font-size: 32px;
+  margin-left: 0%;
+  margin-top: 0%;
+  color: #ffa500;
+}
+
+.content-item h3 {
+  color: #333;
+  margin-top: 0%;
+}
+
+.content-item p {
+  color: #555;
+  margin-top: 0%;
+}
+    
+}
+
+</style>
+<body>
+    <div class="oggy">
+        <div class="main">
+        <div class="bg">
+        <header>
+            <h1>GP.</h1>
+        <nav> 
+        <ul>
+           <li><a href="#">Home</a>
+            <li><a href="#">About</a>
+                <li><a href="#">Services</a>
+                    <li><a href="#">Portfolio</a>
+                        <li><a href="#">Team</a></li>
+                    </li>
+                </li>
+            </li>
+        </li>
+            <li><a href="#">Dropdown</a>
+            <div class="db"></div>
+            </li>
+            <li><a href="#">Contact</a></li>
+        </ul>        
+    </nav>
+    <button class="btn" type="button" >Get Started</button>
+    </header>
+    <div class="bmain">
+    <div class="main1">
+    <div class="tb" data-aos="fade-up"><h1>Powerful Digital Solutions With GP.</h1></div>
+    <div class="tb2"data-aos="fade-up"><p>We are team of talented digital marketers</p></div>
+    <div class="bb">
+        <div class="sb1"data-aos="fade-up" ><i class="fa-solid fa-envelope"></i><p>Lorem Ipsum</p></div>
+        <div class="sb2"data-aos="fade-up"><i class="fa-solid fa-shield-halved"></i><p>Dolor Sitema</p></div>
+        <div class="sb3"data-aos="fade-up"><i class="fa-solid fa-cart-shopping"></i><p>Lorem Ipsum</p></div>
+        <div class="sb4"data-aos="fade-up"><i class="fa-solid fa-paper-plane"></i><p>Magni Dolores</p></div>
+        <div class="sb5"data-aos="fade-up"><i class="fa-solid fa-truck"></i><p>Lorem Ipsum</p></div>
+    </div>
+</div>
+</div>
+</div>
+    </div>
+    <!-- main2 section -->
+    <div class="main2">
+        <div class="mm2">
+    <img src="../Assets/Image/about.jpg" height="350px" width="450px"  data-aos="fade-up">
+    <div class="tb3" data-aos="fade-up">
+        <h2>
+            Voluptatem dignissimos.
+        </h2>
+        <b>
+         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        <br><br>
+       (1). Ullamco laboris nisi ut aliquip ex ea commodo consequat.
+        <br><br>
+       (2). Duis aute irure dolor in reprehenderit in voluptate velit.
+        <br><br>    
+        (3). Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.
+        <br><br>
+        Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident
+    </b>
+    </div>
+</div>
+</div>
+    <!-- main3 section -->
+     <div class="main3">
+        <div class="carousel" data-aos="fade-up"
+        data-flickity='{ "freeScroll": true, "contain": true, "prevNextButtons": false, "pageDots": false }'>
+        <div class="carousel-cell1"><img src="../Assets/Image/client-1.png" height="50px" width="100px"></div>
+        <div class="carousel-cell2"><img src="../Assets/Image/client-2.png" height="50px" width="100px"></div>
+        <div class="carousel-cell3"><img src="../Assets/Image/client-3.png" height="50px" width="100px"></div>
+        <div class="carousel-cell4"><img src="../Assets/Image/client-4.png" height="50px" width="100px"></div>
+        <div class="carousel-cell5"><img src="../Assets/Image/client-5.png" height="50px" width="100px"></div>
+        <div class="carousel-cell6"><img src="../Assets/Image/client-6.png" height="50px" width="100px"></div>
+        <div class="carousel-cell7"><img src="../Assets/Image/client-7.png" height="50px" width="100px"></div>
+        <div class="carousel-cell8"><img src="../Assets/Image/client-1.png" height="50px" width="100px"></div>
+        <div class="carousel-cell9"><img src="../Assets/Image/client-2.png" height="50px" width="100px"></div>
+        <div class="carousel-cell10"><img src="../Assets/Image/client-3.png" height="50px" width="100px"></div>
+        <div class="carousel-cell11"><img src="../Assets/Image/client-4.png" height="50px" width="100px"></div>
+        <div class="carousel-cell12"><img src="../Assets/Image/client-5.png" height="50px" width="100px"></div>
+        <div class="carousel-cell13"><img src="../Assets/Image/client-6.png" height="50px" width="100px"></div>
+        <div class="carousel-cell714"><img src="../Assets/Image/client-7.png" height="50px" width="100px"></div>
+      </div>
+      </div>
+    <!-- .main4 section -->
+    <div class="main4">
+    <div class="text1" data-aos="fade-up">Services
+    <div class="text2" data-aos="fade-up"></div></div>
+    <div class="text3" data-aos="fade-up">Check our Services</div>
+    <div class="bbbb1"data-aos="fade-up">
+    <div class="bbbbc1"><i class="fa-brands fa-codepen"></i>
+    <div class="bbt1"><p>lorem</p><b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint perferendis ullam </b></div>
+    </div>
+    <div class="bbbbc2"><i class="fa-brands fa-docker"></i>
+    <div class="bbt2"><p>lorem</p><b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint perferendis ullam </b></div>
+    </div>
+    <div class="bbbbc3"><i class="fa-brands fa-html5"></i>
+        <div class="bbt3"><p>lorem</p><b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint perferendis ullam </b></div>
+    </div>
+    </div>
+    <div class="bbbb2"data-aos="fade-up">
+    <div class="bbbbc4"><i class="fa-brands fa-cloudflare"></i>
+        <div class="bbt4"><p>lorem</p><b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint perferendis ullam </b></div>
+    </div>
+    <div class="bbbbc5"><i class="fa-brands fa-cc-visa"></i>
+        <div class="bbt5"><p>lorem</p><b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint perferendis ullam </b></div>
+    </div>
+    <div class="bbbbc6"><i class="fa-brands fa-gitlab"></i>
+        <div class="bbt6"><p>lorem</p><b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint perferendis ullam </b></div>
+    </div>
+    </div>
+    </div>
+    <!-- .main03 section -->
+     <div class="main03">
+        <div class="container">
+            <div class="image-section">
+              <img src="../Assets/Image/features-bg.jpg" alt="                             " data-aos="zoom-in-down" >
+            </div>
+            <div class="content-section">
+              <div class="content-item"data-aos="zoom-in-down" >
+                <div class="icon"><i class="fa-regular fa-face-smile"data-aos="zoom-in-down" ></i></div>
+                
+                <p>Consequuntur sunt aut quasi enim aliquam quae harum pariatur laboris nisi ut aliquip</p>
+              </div>
+              <div class="content-item"data-aos="zoom-in-down" >
+                <div class="icon"><i class="fa-regular fa-star"data-aos="zoom-in-down" ></i></div>
+                
+                <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt</p>
+              </div>
+              <div class="content-item"data-aos="zoom-in-down" >
+                <div class="icon"><i class="fa-regular fa-heart"data-aos="zoom-in-down" ></i></div>
+                
+                <p>Aut suscipit aut cum nemo deleniti aut omnis. Doloribus ut maiores omnis facere</p>
+              </div>
+              <div class="content-item"data-aos="zoom-in-down" >
+                <div class="icon"><i class="fa-regular fa-paper-plane"data-aos="zoom-in-down" ></i></div>
+                
+                <p>Expedita veritatis consequuntur nihil tempore laudantium vitae denat pacta </p>
+              </div>
+            </div>
+          </div>
+        </div>
+    <!-- .main5 section -->
+    <div class="main5">
+        <div class="imgc">
+            <div class="itb"data-aos="zoom-in-up"><h3>Call To Action</h3><p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos reiciendis, fuga unde quia dignissimos velit, eveniet accusamus amet ab expedita dolor veritatis nisi? Nostrum, veniam. Quasi soluta ea itaque consectetur?</p>
+            <div class="button10"><button class="btn" type="button" >Get Started</button></div>
+            </div>
+        </div>
+    </div>
+    <!-- main6 section -->
+    <div class="main6">
+        <div class="text1" data-aos="fade-up">Portfolio
+            <div class="text2" data-aos="fade-up"></div></div>
+            <div class="text3" data-aos="fade-up">Check our Portfolio</div>
+              <div class="picbox">
+                 <div class="picbox2"> <img src="../Assets/Image/masonry-portfolio-1.jpg" alt="" height="320px" width="300px"data-aos="fade-up">
+                 <img src="../Assets/Image/masonry-portfolio-2.jpg" height="250px" width="320px"data-aos="fade-up">
+                 <img src="../Assets/Image/masonry-portfolio-3.jpg" height="200px" width="203px"data-aos="fade-up">
+                </div>
+                <div class="picbox3"> <img src="../Assets/Image/masonry-portfolio-4.jpg" alt=""height="200px" width="203px"data-aos="fade-up">
+                    <img src="../Assets/Image/masonry-portfolio-5.jpg" height="250px" width="250px"data-aos="fade-up">
+                    <img src="../Assets/Image/masonry-portfolio-6.jpg" height="300px" width="300px"data-aos="fade-up">
+                   </div>
+                   <div class="picbox4"> <img src="../Assets/Image/masonry-portfolio-7.jpg" alt=""height="200px" width="203px"data-aos="fade-up">
+                    <img src="../Assets/Image/masonry-portfolio-8.jpg" height="250px" width="250px"data-aos="fade-up">
+                   </div>
+            </div>       
+    </div>
+    <!-- .main7 section -->
+    <div class="main7">
+        <img src="../Assets/Image/stats-img.jpg" height="350px" width="400px" data-aos="fade-up">
+        <div class="main7t"data-aos="fade-up"><b>Voluptatem dignissimos provident quasi</b>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Duis aute irure dolor in reprehenderit</p>
+            <div class="mf">
+            <div class="font1"data-aos="fade-up"><i class="fa-regular fa-face-smile"></i><b>243</b> <p>Happy Clients consequuntur quae</p></div>
+            <div class="font2"data-aos="fade-up"><i class="fa-solid fa-book-open"></i><b>574</b><p>Projects adipisci atque cum</p></div>
+            <div class="font3"data-aos="fade-up"><i class="fa-brands fa-usps"></i><b>1354</b><p>Hours Of Support aut commodi</p></div>
+            <div class="font4"data-aos="fade-up"><i class="fa-brands fa-soundcloud"></i><b>32</b><p>Hard Workers rerum asperiores</p></div>
+        </div>
+    </div>
+    </div>
+    <!-- main8 section -->
+     <div class="main8">
+        <div class="carousel"
+        data-flickity='{ "freeScroll": false, "contain": true, "prevNextButtons": false, "pageDots": true }'>
+        <div class="carousel-cell">
+            <div class="ccd"data-aos="zoom-in-up"><img src="../Assets/Image/testimonials-1.jpg" height="100px" width="100px"><b>&nbsp;&nbsp;&nbsp;&nbsp;Sual Goodman</b><p>Freelancer</p><div class="star"><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i></div><h1>Happy Clients consequuntur quae</h1></div>
+        </div>
+        <div class="carousel-cell">
+            <div class="ccd"data-aos="zoom-in-up"><img src="../Assets/Image/testimonials-2.jpg" height="100px" width="100px"><b>&nbsp;&nbsp;&nbsp;&nbsp;Sarail wilsson</b><p>Manager</p><div class="star"><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i></div><h1>Happy Clients consequuntur quae</h1></div>
+
+        </div>
+        <div class="carousel-cell">
+            <div class="ccd"data-aos="zoom-in-up"><img src="../Assets/Image/testimonials-3.jpg" height="100px" width="100px"><b>&nbsp;&nbsp;&nbsp;&nbsp;Keen Jena karl</b><p>Coe&Party</p><div class="star"><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i></div><h1>Happy Clients consequuntur quae</h1></div>
+
+        </div>
+        <div class="carousel-cell">
+            <div class="ccd"data-aos="zoom-in-up"><img src="../Assets/Image/team-2.jpg" height="100px" width="100px"><b>&nbsp;&nbsp;&nbsp;&nbsp;Lematt Bortown</b><p>Freelancer</p><div class="star"><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i></div><h1>Happy Clients consequuntur quae</h1></div>
+
+        </div>
+        <div class="carousel-cell">
+            <div class="ccd"data-aos="zoom-in-up"><img src="../Assets/Image/team-3.jpg" height="100px" width="100px"><b>&nbsp;&nbsp;&nbsp;&nbsp;Jack mark park</b><p>Freelancer</p><div class="star"><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i></div><h1>Happy Clients consequuntur quae</h1></div>
+
+    </div>
+    </div>
+    </div>
+    <!-- main9 section -->
+<div class="main9">
+    <div class="text1" data-aos="fade-up">Team
+        <div class="text2" data-aos="fade-up"></div></div>
+        <div class="text3" data-aos="fade-up">Check our Team</div>
+        <div class="teamm"data-aos="zoom-in-up">
+            <div class="man"data-aos="zoom-in-up"><img src="../Assets/Image/team-1.jpg" alt="" height="200px" width=" 200px"><h4>Walter White</h4><p>Chief Executive Officer</p></div>
+            <div class="women"data-aos="zoom-in-up"><img src="../Assets/Image/team-22.jpg" alt=""height="200px" width=" 200px"><h4>Sarah Jhonson</h4><p>Product Manager</p></div>
+            <div class="man2"data-aos="zoom-in-up"><img src="../Assets/Image/team-33.jpg" alt=""height="200px" width=" 200px"><h4>William Anderson</h4><p>CTO</p></div>
+            <div class="women2"data-aos="zoom-in-up"><img src="../Assets/Image/team-44.jpg" alt=""height="200px" width=" 200px"><h4>Amanda Jepson</h4><p>Accountant</p></div>
+        </div>
+</div>
+<!-- .main10 section -->
+<div class="main10">
+    <div class="main101">
+    <div class="text1" data-aos="fade-up">Contact
+        <div class="text2" data-aos="fade-up"></div></div>
+        <div class="text3" data-aos="fade-up">Contact US</div>
+        <div class="contactbox"data-aos="zoom-in-down">
+            <input type="box" placeholder="Your Name"data-aos="zoom-in-down">
+            <input type="email" placeholder="Enter your Email"data-aos="zoom-in-down">
+            <br><br>
+            <input type="box2" placeholder="Subject"data-aos="zoom-in-down">
+            <br><br>
+            <textarea name="Message" cols="77" rows="10" placeholder=" Massage"data-aos="zoom-in-down"></textarea>
+            <button class="btn" type="button" data-aos="zoom-in-down">Send Massage</button>
+        </div>  
+        <div class="fontboss"data-aos="zoom-in-down">
+            <div class="add"data-aos="zoom-in-down"><i class="fa-solid fa-location-crosshairs"data-aos="zoom-in-down"><h4>Address</h4><p>A108 Adam Street, New York, NY 535022</p></i></div>
+            <div class="call"data-aos="zoom-in-down"><i class="fa-solid fa-phone"data-aos="zoom-in-down"><h4>Call Us</h4><p>+1 5589 55488 55</p></i></div>
+            <div class="mail"data-aos="zoom-in-down"><i class="fa-solid fa-envelope"data-aos="zoom-in-down"><h4>Email Us</h4><p>info@example.com</p></i></div>
+                      
+    </div>
+
+</div>
+</div>
+
+</div>
+
+    
+    
+    <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
+    <script>
+        var elem = document.querySelector ('.main-carousel');
+var flkty = new Flickity( elem, {
+  // options
+  cellAlign: 'left',
+  contain: true
+});
+
+// element argument can be a selector string
+//   for an individual element
+var flkty = new Flickity( '.main-carousel', {
+  // options
+});
+    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init();
+  </script>
+</body>
+</html>
